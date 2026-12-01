@@ -15578,6 +15578,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21157209743",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 16,
+      "name": "Zwift - TrainerRoad: Lismore",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21171688816",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29427,6 +29436,15 @@
           "distance": 48422.2,
           "elevation_gain": 256.0,
           "moving_time": 4851.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21171688816"
+          ],
+          "count": 1,
+          "distance": 73981.9,
+          "elevation_gain": 111.0,
+          "moving_time": 7219.0
         }
       },
       "Walk": {
@@ -29535,7 +29553,7 @@
       }
     }
   },
-  "generated_at": "2026-11-29T22:02:31.003244+00:00",
+  "generated_at": "2026-12-01T05:33:57.450415+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/42452238",
   "repo": "seanf2525/Aidan_Git_Sweaty_V1",
