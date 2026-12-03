@@ -22514,5 +22514,31 @@
     "start_date_local": "2026-11-29T16:34:58Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 78667.5,
+    "elevation_gain": 120.0,
+    "id": "21208152099",
+    "moving_time": 7211.0,
+    "name": "Zwift - TrainerRoad: Eclipse +3",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T16:16:30Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 18309.3,
+    "elevation_gain": 28.0,
+    "id": "21212239789",
+    "moving_time": 1831.0,
+    "name": "Zwift - TrainerRoad: Fletcher",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-03T04:58:40Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
