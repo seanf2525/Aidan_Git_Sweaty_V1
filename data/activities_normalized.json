@@ -22540,5 +22540,31 @@
     "start_date_local": "2026-12-03T04:58:40Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 19004.5,
+    "elevation_gain": 173.0,
+    "id": "21221663401",
+    "moving_time": 1813.0,
+    "name": "Zwift - Pacer Group Ride with Jacques",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-03T21:27:21Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 72141.7,
+    "elevation_gain": 625.0,
+    "id": "21230168029",
+    "moving_time": 7216.0,
+    "name": "Zwift - Group Ride: AHDR FAB Rolls p/b JetBlack (C)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T14:15:00Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
