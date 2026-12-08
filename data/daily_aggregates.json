@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:16:22.100490+00:00",
+  "generated_at": "2026-12-08T04:01:37.275807+00:00",
   "years": {
     "2019": {
       "Ride": {
@@ -11583,6 +11583,15 @@
           "distance": 68029.4,
           "elevation_gain": 1645.0,
           "moving_time": 9836.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21254410541"
+          ],
+          "count": 1,
+          "distance": 5497.0,
+          "elevation_gain": 19.0,
+          "moving_time": 1466.0
         }
       },
       "Hike": {
@@ -11743,15 +11752,6 @@
           "distance": 9992.0,
           "elevation_gain": 241.0,
           "moving_time": 3324.0
-        },
-        "2026-12-06": {
-          "activity_ids": [
-            "21254410541"
-          ],
-          "count": 1,
-          "distance": 5497.0,
-          "elevation_gain": 19.0,
-          "moving_time": 1466.0
         }
       },
       "Ride": {
