@@ -15641,6 +15641,24 @@
       "type": "GravelRide",
       "url": "https://www.strava.com/activities/21254410541",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 19,
+      "name": "Zwift - Triple Twist in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21280891866",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 13,
+      "name": "Afternoon Ride",
+      "subtype": "GravelRide",
+      "type": "GravelRide",
+      "url": "https://www.strava.com/activities/21290549031",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -27235,6 +27253,15 @@
           "distance": 5497.0,
           "elevation_gain": 19.0,
           "moving_time": 1466.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21290549031"
+          ],
+          "count": 1,
+          "distance": 63415.3,
+          "elevation_gain": 1497.0,
+          "moving_time": 9585.0
         }
       },
       "Hike": {
@@ -29545,6 +29572,15 @@
           "distance": 78380.1,
           "elevation_gain": 120.0,
           "moving_time": 7227.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21280891866"
+          ],
+          "count": 1,
+          "distance": 44345.4,
+          "elevation_gain": 382.0,
+          "moving_time": 4338.0
         }
       },
       "Walk": {
@@ -29653,7 +29689,7 @@
       }
     }
   },
-  "generated_at": "2026-12-09T01:11:36.604066+00:00",
+  "generated_at": "2026-12-10T05:31:38.166391+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/42452238",
   "repo": "seanf2525/Aidan_Git_Sweaty_V1",

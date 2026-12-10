@@ -22592,5 +22592,31 @@
     "start_date_local": "2026-12-06T14:48:56Z",
     "type": "GravelRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 44345.4,
+    "elevation_gain": 382.0,
+    "id": "21280891866",
+    "moving_time": 4338.0,
+    "name": "Zwift - Triple Twist in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T19:49:32Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 63415.3,
+    "elevation_gain": 1497.0,
+    "id": "21290549031",
+    "moving_time": 9585.0,
+    "name": "Afternoon Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-12-09T13:34:33Z",
+    "type": "GravelRide",
+    "year": 2026
   }
 ]
