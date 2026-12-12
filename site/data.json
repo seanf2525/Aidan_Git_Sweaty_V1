@@ -15668,6 +15668,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21303376982",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 15,
+      "name": "Zwift - TrainerRoad: Kanwetz",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21312987401",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29599,6 +29608,15 @@
           "distance": 33118.7,
           "elevation_gain": 53.0,
           "moving_time": 3608.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21312987401"
+          ],
+          "count": 1,
+          "distance": 75630.9,
+          "elevation_gain": 117.0,
+          "moving_time": 7219.0
         }
       },
       "Walk": {
@@ -29707,7 +29725,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:29:03.642727+00:00",
+  "generated_at": "2026-12-12T07:24:49.079245+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/42452238",
   "repo": "seanf2525/Aidan_Git_Sweaty_V1",

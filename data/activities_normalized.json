@@ -22631,5 +22631,18 @@
     "start_date_local": "2026-12-10T18:29:32Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 75630.9,
+    "elevation_gain": 117.0,
+    "id": "21312987401",
+    "moving_time": 7219.0,
+    "name": "Zwift - TrainerRoad: Kanwetz",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T15:21:46Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
