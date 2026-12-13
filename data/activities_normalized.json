@@ -22644,5 +22644,18 @@
     "start_date_local": "2026-12-11T15:21:46Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 3370.8,
+    "elevation_gain": 113.7,
+    "id": "21322066798",
+    "moving_time": 3426.0,
+    "name": "Morning Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-12T10:18:28Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
