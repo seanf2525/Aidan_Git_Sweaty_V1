@@ -22657,5 +22657,44 @@
     "start_date_local": "2026-12-12T10:18:28Z",
     "type": "Hike",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 27370.1,
+    "elevation_gain": 42.0,
+    "id": "21334786876",
+    "moving_time": 2625.0,
+    "name": "Zwift - TrainerRoad: Senger",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T12:01:28Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 6444.8,
+    "elevation_gain": 145.0,
+    "id": "21335048059",
+    "moving_time": 762.0,
+    "name": "Zwift - Race: GTR - Alpe Du Zwift Race (A)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T13:00:13Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 11514.9,
+    "elevation_gain": 238.0,
+    "id": "21336134601",
+    "moving_time": 4059.0,
+    "name": "Afternoon Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "MountainBikeRide",
+    "start_date_local": "2026-12-13T14:15:32Z",
+    "type": "MountainBikeRide",
+    "year": 2026
   }
 ]
