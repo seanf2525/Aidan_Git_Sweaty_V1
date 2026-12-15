@@ -22696,5 +22696,18 @@
     "start_date_local": "2026-12-13T14:15:32Z",
     "type": "MountainBikeRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 33214.1,
+    "elevation_gain": 618.0,
+    "id": "21352217574",
+    "moving_time": 3995.0,
+    "name": "Zwift - Glyph Heights in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T04:48:29Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
