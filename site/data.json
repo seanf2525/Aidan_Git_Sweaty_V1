@@ -15731,6 +15731,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21385986403",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 17,
+      "name": "Zwift - Island Interlude in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21403969050",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 18,
+      "name": "Zwift - TrainerRoad: Recess -5",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21404044620",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29717,6 +29735,16 @@
           "distance": 4692.9,
           "elevation_gain": 6.0,
           "moving_time": 524.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21403969050",
+            "21404044620"
+          ],
+          "count": 2,
+          "distance": 40392.7,
+          "elevation_gain": 234.0,
+          "moving_time": 3938.0
         }
       },
       "Walk": {
@@ -29825,7 +29853,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T19:00:40.744249+00:00",
+  "generated_at": "2026-12-20T19:06:44.812352+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/42452238",
   "repo": "seanf2525/Aidan_Git_Sweaty_V1",

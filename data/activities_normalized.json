@@ -22722,5 +22722,31 @@
     "start_date_local": "2026-12-18T04:40:46Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 37730.1,
+    "elevation_gain": 228.0,
+    "id": "21403969050",
+    "moving_time": 3631.0,
+    "name": "Zwift - Island Interlude in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T17:42:53Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 2662.6,
+    "elevation_gain": 6.0,
+    "id": "21404044620",
+    "moving_time": 307.0,
+    "name": "Zwift - TrainerRoad: Recess -5",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T18:48:58Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
