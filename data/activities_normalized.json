@@ -22748,5 +22748,31 @@
     "start_date_local": "2026-12-19T18:48:58Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 3491.7,
+    "elevation_gain": 6.0,
+    "id": "21414949363",
+    "moving_time": 389.0,
+    "name": "Zwift - TrainerRoad: Piramida",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T17:25:11Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 13041.1,
+    "elevation_gain": 21.0,
+    "id": "21415106695",
+    "moving_time": 1454.0,
+    "name": "Zwift - TrainerRoad: Lazy Mountain -1",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T17:33:03Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
