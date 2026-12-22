@@ -22774,5 +22774,31 @@
     "start_date_local": "2026-12-20T17:33:03Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 17082.8,
+    "elevation_gain": 122.0,
+    "id": "21429607261",
+    "moving_time": 1807.0,
+    "name": "Zwift - Chasing the Sun in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-22T05:03:14Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 6298.5,
+    "elevation_gain": 12.0,
+    "id": "21429743489",
+    "moving_time": 668.0,
+    "name": "Zwift - TrainerRoad: Recess -5",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-22T05:34:41Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

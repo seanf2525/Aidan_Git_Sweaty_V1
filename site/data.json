@@ -15767,6 +15767,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21415106695",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 5,
+      "name": "Zwift - Chasing the Sun in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21429607261",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 5,
+      "name": "Zwift - TrainerRoad: Recess -5",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21429743489",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29773,6 +29791,16 @@
           "distance": 16532.8,
           "elevation_gain": 27.0,
           "moving_time": 1843.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "21429607261",
+            "21429743489"
+          ],
+          "count": 2,
+          "distance": 23381.3,
+          "elevation_gain": 134.0,
+          "moving_time": 2475.0
         }
       },
       "Walk": {
@@ -29881,7 +29909,7 @@
       }
     }
   },
-  "generated_at": "2026-12-21T22:25:03.373330+00:00",
+  "generated_at": "2026-12-22T20:42:35.032021+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/42452238",
   "repo": "seanf2525/Aidan_Git_Sweaty_V1",
