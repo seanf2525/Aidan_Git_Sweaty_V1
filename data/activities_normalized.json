@@ -22800,5 +22800,44 @@
     "start_date_local": "2026-12-22T05:34:41Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 3507.7,
+    "elevation_gain": 9.0,
+    "id": "21448925671",
+    "moving_time": 340.0,
+    "name": "Zwift - One Ride to Rule Them All in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-23T18:33:18Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 28116.6,
+    "elevation_gain": 292.0,
+    "id": "21449331628",
+    "moving_time": 2778.0,
+    "name": "Zwift - One Ride to Rule Them All in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-23T18:57:27Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 4074.3,
+    "elevation_gain": 20.0,
+    "id": "21449523870",
+    "moving_time": 613.0,
+    "name": "Zwift - Seafoam Circuit in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-23T20:05:35Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
