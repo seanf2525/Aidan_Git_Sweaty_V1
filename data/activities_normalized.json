@@ -22839,5 +22839,31 @@
     "start_date_local": "2026-12-23T20:05:35Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 32795.4,
+    "elevation_gain": 394.0,
+    "id": "21477757808",
+    "moving_time": 3631.0,
+    "name": "Zwift - Dust In The Wind in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-26T14:31:26Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 8696.1,
+    "elevation_gain": 12.0,
+    "id": "21477904701",
+    "moving_time": 906.0,
+    "name": "Zwift - TrainerRoad: Recess -5",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-26T15:37:41Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
