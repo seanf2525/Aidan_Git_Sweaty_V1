@@ -22865,5 +22865,18 @@
     "start_date_local": "2026-12-26T15:37:41Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 103831.0,
+    "elevation_gain": 1815.0,
+    "id": "21489518917",
+    "moving_time": 15189.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-12-27T10:08:28Z",
+    "type": "GravelRide",
+    "year": 2026
   }
 ]
