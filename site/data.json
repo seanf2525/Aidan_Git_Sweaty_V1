@@ -15857,6 +15857,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21516343439",
       "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 18,
+      "name": "Zwift - TrainerRoad: Antelope +4",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21528398752",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 19,
+      "name": "Zwift - TrainerRoad: Recess -1",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21528576509",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29913,6 +29931,16 @@
           "distance": 36271.2,
           "elevation_gain": 140.0,
           "moving_time": 3614.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21528398752",
+            "21528576509"
+          ],
+          "count": 2,
+          "distance": 56173.4,
+          "elevation_gain": 85.0,
+          "moving_time": 5434.0
         }
       },
       "Walk": {
@@ -30021,7 +30049,7 @@
       }
     }
   },
-  "generated_at": "2026-12-30T23:36:07.484827+00:00",
+  "generated_at": "2026-12-31T21:14:02.587185+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/42452238",
   "repo": "seanf2525/Aidan_Git_Sweaty_V1",

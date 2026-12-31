@@ -22904,5 +22904,31 @@
     "start_date_local": "2026-12-29T18:43:12Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 47601.8,
+    "elevation_gain": 73.0,
+    "id": "21528398752",
+    "moving_time": 4529.0,
+    "name": "Zwift - TrainerRoad: Antelope +4",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-30T18:07:36Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 8571.6,
+    "elevation_gain": 12.0,
+    "id": "21528576509",
+    "moving_time": 905.0,
+    "name": "Zwift - TrainerRoad: Recess -1",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-30T19:31:34Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
