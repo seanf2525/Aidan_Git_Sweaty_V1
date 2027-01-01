@@ -22930,5 +22930,44 @@
     "start_date_local": "2026-12-30T19:31:34Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 42026.9,
+    "elevation_gain": 222.0,
+    "id": "21540211630",
+    "moving_time": 4206.0,
+    "name": "Zwift - Pacific Pursuit in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-31T18:07:15Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 9613.2,
+    "elevation_gain": 96.0,
+    "id": "21540364543",
+    "moving_time": 1208.0,
+    "name": "Zwift - TrainerRoad: Recess -2",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-31T19:21:30Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 74190.1,
+    "elevation_gain": 112.0,
+    "id": "21548665267",
+    "moving_time": 7243.0,
+    "name": "Zwift - TrainerRoad: El Picacho -3",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2027-01-01T12:47:08Z",
+    "type": "VirtualRide",
+    "year": 2027
   }
 ]
